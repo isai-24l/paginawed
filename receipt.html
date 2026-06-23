@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recibo - Nexus Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <h2>Nexus Games</h2>
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <a href="index.html">Tienda</a>
+            <a href="checkout.html">Mi Carrito</a>
+            <a href="login.html" id="authLink">Iniciar Sesión</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="receipt-box">
+            <h1>✅ ¡Pago Exitoso!</h1>
+            <p>Gracias por tu compra, <strong id="r-user"></strong>.</p>
+            <br>
+            <div style="background: rgba(0, 210, 255, 0.1); padding: 15px; border-radius: 8px; text-align: left;">
+                <p><strong>📋 ID de Transacción:</strong> <span id="r-tx"></span></p>
+                <p><strong>📅 Fecha:</strong> <span id="r-date"></span></p>
+                <p><strong>💳 Tarjeta:</strong> <span id="r-card"></span></p>
+                <hr style="border: none; border-top: 1px dashed rgba(255, 255, 255, 0.2); margin: 10px 0;">
+                <div id="r-items"></div>
+                <hr style="border: none; border-top: 1px dashed rgba(255, 255, 255, 0.2); margin: 10px 0;">
+                <p><strong>Subtotal:</strong> $<span id="r-subtotal">0.00</span></p>
+                <p><strong>Cupón:</strong> <span id="r-coupon">N/A</span></p>
+                <p><strong style="color: var(--success);">Descuento:</strong> -$<span id="r-discount">0.00</span></p>
+                <p style="font-size: 1.2rem; font-weight: 700; color: var(--accent); border-top: 2px solid rgba(0, 210, 255, 0.2); padding-top: 10px; margin-top: 10px;">
+                    Total: $<span id="r-total"></span>
+                </p>
+            </div>
+            <br>
+            <p style="color: gray; font-size: 0.9rem;">Se ha enviado un comprobante a tu correo electrónico.</p>
+            <br>
+            <div style="display: flex; gap: 10px; justify-content: center;">
+                <a href="index.html"><button style="width: auto; padding: 12px 30px;">🏠 Volver al Catálogo</button></a>
+                <button onclick="viewPurchaseHistory()" style="width: auto; padding: 12px 30px; background: rgba(0, 210, 255, 0.2); border: 1px solid var(--accent);">📜 Historial</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

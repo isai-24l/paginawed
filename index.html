@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nexus Games - Catálogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <h2>Nexus Games</h2>
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <a href="index.html">Tienda</a>
+            <a href="checkout.html" style="position: relative;">Mi Carrito <span id="cartCounter" style="background: #ff1744; color: white; border-radius: 50%; width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.8rem; margin-left: 5px;">0</span></a>
+            <a href="login.html" id="authLink">Iniciar Sesión</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Catálogo de Juegos</h1>
+        <div class="filters">
+            <input type="text" id="searchInput" class="search-bar" placeholder="Buscar juegos...">
+            <select id="categorySelect">
+                <option value="Todos">Categoría</option>
+                <option value="Aventura">Aventura</option>
+                <option value="RPG">RPG</option>
+                <option value="Acción">Acción</option>
+                <option value="Sandbox">Sandbox</option>
+                <option value="Metroidvania">Metroidvania</option>
+                <option value="Puzzle">Puzzle</option>
+                <option value="Souls-like">Souls-like</option>
+                <option value="Simulación">Simulación</option>
+                <option value="Shooter">Shooter</option>
+                <option value="Social">Social</option>
+            </select>
+            <select id="sortSelect">
+                <option value="">Ordenar por</option>
+                <option value="rating">Rating</option>
+                <option value="price-asc">Precio: Menor</option>
+                <option value="price-desc">Precio: Mayor</option>
+                <option value="discount">Descuento</option>
+            </select>
+        </div>
+        <div class="grid" id="gameGrid"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
